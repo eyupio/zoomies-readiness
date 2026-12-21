@@ -1,0 +1,3 @@
+# Review routing for every file, the CI workflows under .github/ included.
+# Requiring code owner review is a branch protection setting, configured separately.
+* @jnnngs

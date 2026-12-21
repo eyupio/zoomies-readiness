@@ -1,0 +1,41 @@
+name: Bug report
+description: A job was classified wrongly, or the action failed or produced a wrong report.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do not include tokens, secrets or private repository data. Report security issues privately, as SECURITY.md describes.
+  - type: input
+    id: version
+    attributes:
+      label: Action version
+      description: The ref used in `uses:`, for example `eyupio/zoomies-readiness@v1` or a commit SHA.
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Workflow or job configuration
+      description: The smallest part of the workflow that reproduces the problem, such as the job's `runs-on`, `container` and `matrix`.
+      render: yaml
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: The classification in the report, or the error and the relevant lines of the job log.
+    validations:
+      required: true
+  - type: input
+    id: runner
+    attributes:
+      label: Runner the action ran on
+      description: For example `ubuntu-latest` or a Zoomies pool label.
