@@ -14,6 +14,7 @@ jobs:
   analyse:
     name: JavaScript and TypeScript
     runs-on: zoomies-linux-x64
+    timeout-minutes: 10
     permissions:
       security-events: write
       packages: read
